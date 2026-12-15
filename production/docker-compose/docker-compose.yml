@@ -87,7 +87,7 @@ services:
     logging: *default-logging
 
   prometheus:
-    image: prom/prometheus:v3.12.0@sha256:69f5241418838263316593f7274a304b095c40bcf22e57272865da91bd60a8ac
+    image: prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c
     user: root
     command:
       - --config.file=/etc/prometheus/prometheus.yml
